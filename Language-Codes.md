@@ -42,10 +42,10 @@
 * Latin la
 * Mandarin Chinese zh-CN
 * Traditional Taiwan zh-TW
-* Simplified China zh-CN
 * Simplified
+  * Simplified China zh-CN
   * Simplified Hong Kong zh-HK
-  * Yue Chinese (Traditional Hong Kong) zh-yue
+* Yue Chinese (Traditional Hong Kong) zh-yue
 * Malaysian ms-MY
 * Norwegian no-NO
 * Polish pl
